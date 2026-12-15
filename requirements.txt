@@ -7,7 +7,7 @@ natsort
 Pillow
 psutil
 pytz
-pyroblack
+wzgram
 uvloop==0.22.1
 yt_dlp
 pymegatools==1.0.2
